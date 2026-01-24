@@ -1,11 +1,14 @@
 import React from 'react';
+import './Country.css';
 
 const Country = ({ country }) => {
-    console.log(country.flags.png);
+    // console.log(country.flags.png);
     return (
-        <div>
+        <div className='country'>
             <h3>Name : {country.name.common}</h3>
-            <img src={country.flags.png} alt="" />
+            {/* <img src={country.flags.png} alt="" /> */}
+            <p>Independent: {country.independent ? 'Yes' : 'No'}</p>
+            <p>Population: {country.population}</p>
         </div>
     );
 };
